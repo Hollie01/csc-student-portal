@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Payment History — AAU</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="logo">AA</span> Ambrose Alli University</a>
+    <nav class="navlinks">
+      <a href="dashboard.html">Dashboard</a>
+      <a class="btn" href="login.html">Logout</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero" style="padding-top:1.5rem">
+    <h2 class="heading" data-animate>Payment History</h2>
+    <p class="subtle" data-animate>View and download your past transaction receipts.</p>
+
+    <div class="card" data-animate>
+      <input placeholder="Search by payment type or date..." />
+      <div style="overflow:auto; margin-top:1rem">
+        <table class="table">
+          <thead>
+            <tr><th>Date</th><th>Payment Type</th><th>Amount</th><th>Status</th><th>Action</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>15 Oct 2023</td><td>School Fees</td><td>NGN 150,000</td>
+              <td><span class="badge success">Successful</span></td>
+              <td><a class="btn ghost" href="#">Download Receipt</a></td>
+            </tr>
+            <tr>
+              <td>10 Sep 2023</td><td>Hostel Levy</td><td>NGN 25,000</td>
+              <td><span class="badge success">Successful</span></td>
+              <td><a class="btn ghost" href="#">Download Receipt</a></td>
+            </tr>
+            <tr>
+              <td>05 Sep 2023</td><td>Departmental Dues</td><td>NGN 5,000</td>
+              <td><span class="badge fail">Failed</span></td>
+              <td><a class="btn" href="payments.html">Retry Payment</a></td>
+            </tr>
+            <tr>
+              <td>12 Aug 2023</td><td>Library Fee</td><td>NGN 2,500</td>
+              <td><span class="badge success">Successful</span></td>
+              <td><a class="btn ghost" href="#">Download Receipt</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

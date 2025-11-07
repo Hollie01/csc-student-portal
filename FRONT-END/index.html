@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AAU Student Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="logo">AA</span> Ambrose Alli University
+    </a>
+    <nav class="navlinks">
+      <a href="#features">About</a>
+      <a href="support.html">Support</a>
+      <a class="btn" href="login.html">Login</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container hero">
+    <div class="hero-card" data-animate>
+      <h1 class="headline">Welcome to the <br/>Ambrose Alli University <br/>Student Portal</h1>
+      <p class="subtle">Access course materials, check results, and manage payments—everything in one place.</p>
+      <div style="display:flex; gap:.7rem; margin-top:1rem">
+        <a class="btn" href="login.html">Login to Portal</a>
+        <a class="btn ghost" href="register.html">Register</a>
+      </div>
+    </div>
+
+    <div class="kpis" data-animate>
+      <div class="kpi"><div class="muted">Active Students</div><b>15,240</b></div>
+      <div class="kpi"><div class="muted">Courses</div><b>1,120</b></div>
+      <div class="kpi"><div class="muted">Departments</div><b>13</b></div>
+    </div>
+
+    <section id="features" class="grid grid-3" style="margin-top:1rem">
+      <div class="card" data-animate>
+        <h3 class="heading">Course Registration</h3>
+        <p class="subtle">Easily register every semester and track your units.</p>
+      </div>
+      <div class="card" data-animate>
+        <h3 class="heading">Check Results</h3>
+        <p class="subtle">Instant access to grades and academic transcripts.</p>
+      </div>
+      <div class="card" data-animate>
+        <h3 class="heading">Fee Payment</h3>
+        <p class="subtle">Secure online payments with receipts.</p>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:1.2rem" data-animate>
+      <form class="form" data-demo-submit>
+        <h3 class="heading">Need Help?</h3>
+        <div class="row">
+          <div>
+            <label>Name</label>
+            <input placeholder="John Doe" />
+          </div>
+          <div>
+            <label>Student ID</label>
+            <input placeholder="CST/12/345" />
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label>Email Address</label>
+            <input type="email" placeholder="you@example.com" />
+          </div>
+          <div>
+            <label>Subject</label>
+            <input placeholder="Fees / Login / Course Reg..." />
+          </div>
+        </div>
+        <div>
+          <label>Message</label>
+          <textarea rows="5" placeholder="Describe your issue..."></textarea>
+        </div>
+        <button class="btn" type="submit">Submit Request</button>
+        <p class="help">Demo front-end only.</p>
+      </form>
+    </section>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container card-row">
+    <span>© 2024 Ambrose Alli University. All rights reserved.</span>
+    <div class="navlinks">
+      <a href="#">Main Website</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

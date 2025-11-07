@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Make a Payment — AAU</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="logo">AA</span> Ambrose Alli University</a>
+    <nav class="navlinks">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="payment-history.html">Payment History</a>
+      <a class="btn" href="login.html">Logout</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="center" style="padding:2rem 0">
+    <form class="form" style="max-width:560px" data-demo-submit data-animate>
+      <h1 class="heading">Make a Payment</h1>
+      <p class="subtle">Complete your payment securely in a few steps.</p>
+
+      <label>Select Payment Type</label>
+      <select>
+        <option>School Fees</option>
+        <option>Hostel Levy</option>
+        <option>Departmental Dues</option>
+        <option>Library Fee</option>
+      </select>
+
+      <label>Amount (NGN)</label>
+      <input value="25,000.00" />
+
+      <button class="btn" type="submit">Proceed to Pay</button>
+      <p class="help">Front-end only (hook to Paystack or backend later).</p>
+    </form>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

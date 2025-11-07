@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create Account — AAU</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="center">
+<main class="container" style="max-width:680px">
+  <form class="form" data-animate data-demo-submit>
+    <h1 class="heading">Create Your Account</h1>
+    <p class="subtle">Join the Ambrose Alli University Student Portal</p>
+
+    <label>Full Name</label>
+    <input placeholder="e.g., John Doe"/>
+
+    <div class="row">
+      <div>
+        <label>Matric Number</label>
+        <input placeholder="e.g., CSC/01/12345">
+      </div>
+      <div>
+        <label>Student ID</label>
+        <input placeholder="e.g., STU-54321">
+      </div>
+    </div>
+
+    <label>Email</label>
+    <input type="email" placeholder="yourname@student.aau.edu.ng">
+
+    <div class="row">
+      <div>
+        <label>Password</label>
+        <div style="position:relative">
+          <input id="reg-pass" type="password" placeholder="Enter a strong password">
+          <button type="button" class="btn muted" style="position:absolute; right:6px; top:6px; padding:.55rem .7rem" data-toggle-password data-target="reg-pass">👁</button>
+        </div>
+      </div>
+      <div>
+        <label>Confirm Password</label>
+        <div style="position:relative">
+          <input id="reg-pass2" type="password" placeholder="Re-enter your password">
+          <button type="button" class="btn muted" style="position:absolute; right:6px; top:6px; padding:.55rem .7rem" data-toggle-password data-target="reg-pass2">👁</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div>
+        <label>Department</label>
+        <select>
+          <option>Computer Science</option>
+          <option>Mechanical Engineering</option>
+          <option>Accounting</option>
+        </select>
+      </div>
+      <div>
+        <label>Level</label>
+        <select>
+          <option>100 Level</option><option>200 Level</option><option>300 Level</option><option>400 Level</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="btn" type="submit">Register</button>
+    <p class="help">Demo front-end only. After register, go to <a href="login.html">Login</a>.</p>
+  </form>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

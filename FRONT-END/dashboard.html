@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard — AAU</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="logo">AA</span> Ambrose Alli University</a>
+    <nav class="navlinks">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="profile.html">Profile</a>
+      <a href="payments.html">Payments</a>
+      <a href="announcements.html">Announcements</a>
+      <a class="btn" href="login.html">Logout</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero" style="padding-top:1.5rem">
+    <div>
+      <h2 class="heading" data-animate>Welcome, David</h2>
+      <p class="subtle" data-animate>Here is a summary of your portal</p>
+    </div>
+
+    <div class="grid grid-3" data-animate>
+      <a class="card center" href="profile.html"><div>👤</div><b>Profile</b></a>
+      <a class="card center" href="payment-history.html"><div>🧾</div><b>Payment History</b></a>
+      <a class="card center" href="payments.html"><div>🎓</div><b>Course Reg</b></a>
+    </div>
+
+    <div class="grid grid-2" style="align-items:start" data-animate>
+      <div class="card">
+        <h3 class="heading">Recent Notifications</h3>
+        <div class="stack">
+          <div class="card-row">
+            <div><b>📣 Exam Timetable Released</b><div class="muted">The timetable for first semester is out.</div></div>
+            <span class="badge">2 days ago</span>
+          </div>
+          <div class="card-row">
+            <div><b>⏰ Fee Payment Deadline</b><div class="muted">Please complete your fee payment before 30th Nov.</div></div>
+            <span class="badge">5 days ago</span>
+          </div>
+          <div class="card-row">
+            <div><b>🎉 Matriculation Ceremony</b><div class="muted">New students date confirmed: 15th Dec.</div></div>
+            <span class="badge">1 week ago</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="heading">Payment Summary</h3>
+        <div class="stack">
+          <div class="card-row"><span class="muted">Amount Due</span><b id="due">₦250,000</b></div>
+          <div class="card-row"><span class="muted">Amount Paid</span><b style="color:var(--success)">₦150,000</b></div>
+          <div class="card-row"><span class="muted">Pending Balance</span><b style="color:#ff9e9e">₦100,000</b></div>
+          <div class="progress"><span id="progressbar" style="width:0%"></span></div>
+          <a class="btn" href="payments.html">Make Payment</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script type="module">
+  import { setProgress, countUp } from '.app.js';
+  setProgress('#progressbar', 60);
+  countUp(document.querySelector('#due'), 250000);
+</script>
+</body>
+</html>
